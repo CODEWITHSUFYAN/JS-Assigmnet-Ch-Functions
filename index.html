@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+
+        function checkNumber(num) {
+            if(num % 2 == 0){
+                return "Even"
+            }else {
+                return "Odd"
+            }
+        }
+
+        console.log(checkNumber(4));   
+        
+        function maxOfThree(a, b, c){
+            if(a > b && a > c){
+                console.log(`The max of three is: ${a}`);
+            }
+            else if(b > a && b > c){
+                console.log(`The max of three is: ${b}`);
+            }
+            else {
+                console.log(`The max of three is: ${c}`);
+            }
+        }
+
+        maxOfThree(20,5,8)
+
+
+        function printTable(n, limit) {
+            for(let i = 1; i<=limit ; i++){
+                console.log(`${n} x ${i} = ${n*i}`);
+            }
+        }
+
+        printTable(3,25)
+
+        function getGrade(marks, subject) {
+            if(marks >= 40){
+                return `${subject}: Pass`
+            }else {
+                return `${subject}: Fail`
+            }   
+        }
+
+        console.log(getGrade(55,"Math"));
+
+        function sumRange(start,end) {
+            let sum = 0
+            for(let i = start; i <= end; i++){
+                sum += i
+            }
+            return sum
+        }
+
+        console.log(sumRange(1,5));
+        
+        function canVote(age, country = " Pakistan") {
+            let result = age >= 18 ? "Yes" + country : "No" + country 
+            return result
+        }
+        
+        console.log(canVote(17));
+
+
+
+    </script>
+
+</body>
+</html>
